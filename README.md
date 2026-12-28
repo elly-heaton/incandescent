@@ -99,3 +99,4 @@ Use Pages CMS to edit text and images. Click **Save**, then Cloudflare builds an
 ## Typography
 
 The logo wordmark, headings, navigation, buttons and all body copy use **Source Serif 4**. The site loads the font from Google Fonts at runtime (the font files are not included in this project). If the font service is unreachable, a serif fallback is used. The fiery sun icon is the same design as before. The full logo graphic is at `public/assets/incandescent-logo-source-serif.png`.
+Website deployment refresh 
