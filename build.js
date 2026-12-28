@@ -5,7 +5,9 @@ const path = require('node:path');
 
 const root = __dirname;
 const out = path.join(root, 'dist');
-const read = name => JSON.parse(fs.readFileSync(path.join(root, 'content', name + '.json'), 'utf8'));
+// Accept the normal folder layout and a flat GitHub upload.
+const contentRoot = fs.existsSync(path.join(root, 'content', 'site.json')) ? path.join(root, 'content') : root;
+const read = name => JSON.parse(fs.readFileSync(path.join(contentRoot, name + '.json'), 'utf8'));
 const site = read('site');
 const about = read('about');
 const services = read('services');
@@ -96,7 +98,27 @@ const contactBody=`<section class="contact-wrap"><div class="container contact-g
 
 fs.rmSync(out,{recursive:true,force:true});
 fs.mkdirSync(out,{recursive:true});
-copyRecursive(path.join(root,'public'),out);
+// Original release uses public/assets/. If GitHub flattened the folders,
+// gather the same assets from the repository root instead.
+if (fs.existsSync(path.join(root, 'public'))) {
+  copyRecursive(path.join(root, 'public'), out);
+} else {
+  const assetsDir = path.join(out, 'assets');
+  fs.mkdirSync(assetsDir, {recursive:true});
+  for (const filename of ['favicon.png', 'incandescent-logo-source-serif.png',
+       'site.js', 'styles.css', 'sun-emblem-mono.png', 'sun-emblem.png']) {
+    const input = path.join(root, filename);
+    if (!fs.existsSync(input)) {
+      throw new Error('Missing website asset: ' + filename);
+    }
+    fs.copyFileSync(input, path.join(assetsDir, filename));
+  }
+  if (fs.existsSync(path.join(root, 'uploads'))) {
+    copyRecursive(path.join(root, 'uploads'), path.join(out, 'uploads'));
+  } else {
+    fs.mkdirSync(path.join(out, 'uploads'), {recursive:true});
+  }
+}
 for(const [url, name, body, description] of [
   ['/', 'About', aboutBody,site.meta_description],
   ['/services/','Services',serviceBody,services.intro],
