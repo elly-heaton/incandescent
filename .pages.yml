@@ -1,3 +1,7 @@
+media:
+  input: uploads
+  output: /uploads
+  rename: safe
 content:
   - name: site
     label: Site settings
