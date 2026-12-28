@@ -1,0 +1,8 @@
+{
+  "name": "incandescent-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Three-page Incandescent consultancy website, Cloudflare Pages and Pages CMS ready.",
+  "scripts": {"build": "node build.js", "preview": "node preview.js"},
+  "engines": {"node": ">=18"}
+}
