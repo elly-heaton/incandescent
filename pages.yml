@@ -1,7 +1,7 @@
 # Pages CMS: the editor reads and saves the JSON files below.
 # Open https://app.pagescms.org and connect your GitHub repository.
 media:
-  input: public/uploads
+  input: uploads
   output: /uploads
   rename: safe
 
@@ -9,7 +9,7 @@ content:
   - name: site
     label: Site settings
     type: file
-    path: content/site.json
+    path: site.json
     operations:
       delete: false
     fields:
@@ -26,7 +26,7 @@ content:
   - name: about
     label: About / Home page
     type: file
-    path: content/about.json
+    path: about.json
     operations:
       delete: false
     fields:
@@ -70,7 +70,7 @@ content:
   - name: services
     label: Services page
     type: file
-    path: content/services.json
+    path: services.json
     operations:
       delete: false
     fields:
@@ -93,7 +93,7 @@ content:
   - name: contact
     label: Contact page
     type: file
-    path: content/contact.json
+    path: contact.json
     operations:
       delete: false
     fields:
