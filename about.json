@@ -1,7 +1,6 @@
 {
-  "eyebrow": "Independent consultancy · UK-wide",
-  "hero_first": "Big picture thinking.",
-  "hero_second": "Practical change.",
+  "hero_first": "Big picture thinking",
+  "hero_second": "Practical change",
   "hero_intro": "I work with charities, funders, public bodies and community organisations to solve problems, strengthen organisations and turn good ideas into meaningful action.",
   "hero_quote": "I have very little patience for injustice, wasted potential or good ideas that never get beyond a meeting room.",
   "intro_label": "The idea behind Incandescent",
@@ -30,20 +29,17 @@
     {
       "title": "Greenford Library",
       "type": "Community ownership",
-      "description": "I spotted the potential in an underused library and said yes. Through Young Ealing Foundation, I led work to turn it into a community hub with two staff, around 30 volunteers and 15 organisations delivering activities, and helped establish an independent community-led charity for its future.",
-      "image": ""
+      "description": "I spotted the potential in an underused library and said yes. Through Young Ealing Foundation, I led work to turn it into a community hub with two staff, around 30 volunteers and 15 organisations delivering activities, and helped establish an independent community-led charity for its future."
     },
     {
       "title": "Ealing Young Champions",
       "type": "Youth voice and influence",
-      "description": "What began as a small youth advisory panel grew into a borough-wide programme: a youth-led strategy, a £300,000 youth-led grant-making programme, peer research, social action and opportunities for young trustees.",
-      "image": ""
+      "description": "What began as a small youth advisory panel grew into a borough-wide programme: a youth-led strategy, a £300,000 youth-led grant-making programme, peer research, social action and opportunities for young trustees."
     },
     {
       "title": "Letting Grow",
       "type": "Building a sustainable charity",
-      "description": "As a founding trustee, I helped the team turn their expertise in environmental and community education into a stronger organisation, supporting strategy, governance, impact measurement and fundraising.",
-      "image": ""
+      "description": "As a founding trustee, I helped the team turn their expertise in environmental and community education into a stronger organisation, supporting strategy, governance, impact measurement and fundraising."
     }
   ]
 }
